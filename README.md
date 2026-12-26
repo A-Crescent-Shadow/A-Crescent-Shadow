@@ -9,7 +9,7 @@
 
 `* This repository is recommended to be viewed in landscape mode,`
 
-`* Thank you for your understanding!`
+`* Thank you for understanding!`
 
 `* =)`
 
@@ -114,4 +114,4 @@ Whoops, did I forget my comrades?
 
 ----
 
-I LOVE ALL OF MY FRIENDS , AND YOU MEAN SO MUCH TO ME !! I HOPE YOU GUYS ARE DOING WELL OUT THERE !!! Also , thank you for reading this , viewer !
+I LOVE ALL OF MY FRIENDS , AND YOU MEAN SO MUCH TO ME !! I HOPE YOU GUYS ARE DOING WELL OUT THERE !!!
