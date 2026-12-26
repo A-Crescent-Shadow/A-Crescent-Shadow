@@ -74,13 +74,44 @@ $${\color{yellow}As\space I\space said\space before\space ,\space call\space me\
 
  Ok . . . This repository will be updated sometime.. maybe never.. have a great day and thanks for reading , visitor!!
 
+---
 
+Whoops, did I forget my comrades?
+  
 ----
  
 [@WhenTheSUNdreams](https://github.com/WhenTheSUNdreams) 
 
-*The Dreaming Sun that Wanders*
+*The Dreaming Sun that Wanders.*
+
+[@radiant-zero](https://github.com/radiant-zero)
+
+*The Radiant Everlasting of an Empty Number.*
+
+[@selozar-tro](https://github.com/selozar-tro)
+
+*The Golden Flower of a Beautiful Death.*
+
+[@harukiiame](https://github.com/harukiiame)
+
+*The Warm Melody of a Caring Composer.*
+
+[@YuukiKoiFish](https://github.com/YuukiKoiFish)
+
+*The Delivery of a Cheerful Cat.*
+
+[@RUMINATINGLEAFS](https://github.com/RUMINATINGLEAFS)
+
+*The Leaf Of Knowledge and Lies.*
+
+[@CL0UDVEIL](https://github.com/CL0UDVEIL)
+
+*The Cloud of Red Dolls.*
+
+[@Ynahdescendants15](https://github.com/Ynahdescendants15)
+
+*The Descendant of Bright Hues.*
 
 ----
 
-Hey , good friend of mine!! HIO!! HIOOO!! *Check them out if you wanna!*
+I LOVE ALL OF MY FRIENDS , AND YOU MEAN SO MUCH TO ME !! I HOPE YOU GUYS ARE DOING WELL OUT THERE !!! Also , thank you for reading this , viewer !
