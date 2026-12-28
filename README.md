@@ -96,6 +96,10 @@ Whoops, did I forget my comrades?
 
 *The Warm Melody of a Caring Composer.*
 
+[@VixionzDeer](https://github.com/VixionzDeer)
+
+*The Paper Enthusiast.* 
+
 [@YuukiKoiFish](https://github.com/YuukiKoiFish)
 
 *The Delivery of a Cheerful Cat.*
