@@ -15,6 +15,10 @@
 
 ----
 
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=VT323&pause=1000&color=FF0000&background=000000&center=true&width=500&lines=*+quite+the+hassle%2C+huh%3F;*+looks+like+i'm+gonna+need+chocolate+for+this.)](https://git.io/typing-svg)
+
+----
+
 $${\color{red}*\space let's\space go,\space partner.}$$
 
 $${\color{red}*\space i\space think\space grillby's\space has\space some\space warm\space stock\space today.}$$
